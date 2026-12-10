@@ -85,9 +85,12 @@ endmodule
 **Logic symbol & Truthtable**
 
 
-<img width="1534" height="999" alt="429034767-04000670-371a-4396-b679-32c2b9899429" src="https://github.com/user-attachments/assets/d6233163-379f-4710-900b-512d6c9b233b" />
 
 <img width="372" height="671" alt="429034614-a3ea7766-0438-4f95-9112-ef5a581fab74" src="https://github.com/user-attachments/assets/b2f89b30-4b08-4ff2-9abe-cc7374dbbee6" />
+
+
+<img width="1534" height="999" alt="429034767-04000670-371a-4396-b679-32c2b9899429" src="https://github.com/user-attachments/assets/d6233163-379f-4710-900b-512d6c9b233b" />
+
 
 **RTL realization Output:** 
  <img width="1919" height="1199" alt="429035353-4b3377bf-3be0-42f9-aa21-4d333b2bb5fd" src="https://github.com/user-attachments/assets/35348d20-e85b-416d-85b0-8bcfeebcf503" />
